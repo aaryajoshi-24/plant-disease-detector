@@ -1,0 +1,15 @@
+# Ignore large ML folders
+dataset/
+model/
+TestingImage/
+TestingImage.zip
+venv/
+__pycache__/
+
+# Python
+*.pyc
+
+# Model weights
+*.h5
+*.pt
+*.pth
